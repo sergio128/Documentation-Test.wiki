@@ -1,5 +1,3 @@
-# DIGITAL PLATFORM – ADMINISTRATOR
-
 ## GETTING STARTED
 An overview of the platform, how to configure and use all the functions that the Company Administrator role have.
 
